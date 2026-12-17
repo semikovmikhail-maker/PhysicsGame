@@ -1,6 +1,11 @@
 {
-  "version": 2,
-  "parts": [],
-  "size": 151760224,
-  "notes": "Механизмы, провода, руки, энциклопедия, улица, цемент"
+  "version": 3,
+  "parts": [
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v3/part00",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v3/part01",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v3/part02",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v3/part03"
+  ],
+  "size": 157141584,
+  "notes": "Молоток с гвоздями: прибивай ящики к машинкам"
 }
