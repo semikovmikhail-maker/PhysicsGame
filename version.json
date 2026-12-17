@@ -1,11 +1,12 @@
 {
-  "version": 3,
+  "version": 4,
   "parts": [
-    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v3/part00",
-    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v3/part01",
-    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v3/part02",
-    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v3/part03"
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v4/part00",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v4/part01",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v4/part02",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v4/part03",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v4/part04"
   ],
-  "size": 157141584,
-  "notes": "Молоток с гвоздями: прибивай ящики к машинкам"
+  "size": 235719664,
+  "notes": "Мультиплеер по коду, голос, NPC, оружие, разрушения, 3 карты"
 }
