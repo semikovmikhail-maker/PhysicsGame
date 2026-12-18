@@ -1,12 +1,13 @@
 {
-  "version": 6,
+  "version": 7,
   "parts": [
-    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v6/part00",
-    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v6/part01",
-    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v6/part02",
-    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v6/part03",
-    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v6/part04"
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v7/part00",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v7/part01",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v7/part02",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v7/part03",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v7/part04",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v7/part05"
   ],
-  "size": 235723872,
-  "notes": "модели больше не просвечивают, настройки графики"
+  "size": 247316464,
+  "notes": "новая карта Закулисье: обычный уровень, бассейны, веселье"
 }
