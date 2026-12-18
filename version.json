@@ -1,12 +1,12 @@
 {
-  "version": 4,
+  "version": 5,
   "parts": [
-    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v4/part00",
-    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v4/part01",
-    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v4/part02",
-    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v4/part03",
-    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v4/part04"
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v5/part00",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v5/part01",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v5/part02",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v5/part03",
+    "https://raw.githubusercontent.com/semikovmikhail-maker/PhysicsGame/main/packs/v5/part04"
   ],
-  "size": 235719664,
-  "notes": "Мультиплеер по коду, голос, NPC, оружие, разрушения, 3 карты"
+  "size": 235720848,
+  "notes": "кнопка «Обновить сейчас», исправлено обновление"
 }
